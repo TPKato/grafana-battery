@@ -1,0 +1,16 @@
+* Script and Grafana-dashboard to monitor battery status on Linux
+
+This repository consists of a Python script that retrieves battery
+information from Linux sysfs (=/sys/class/power_supply/<BAT>/=) and
+outputs it in InfluxDB Line Protocol, together with a Grafana
+dashboard. Data collected by invoking the script from Telegraf's exec
+input plugin is stored in InfluxDB and can be visualized in Grafana.
+
+#+CAPTION: Screenshot of grafana-battery
+#+ATTR_HTML: :alt Screenshot of grafana-battery :title Screenshot of grafana-battery
+[[./grafana-battery.png]]
+
+Visit [[https://www.chinpui.org/hack/en/softwares/grafana-battery/]]
+([[https://www.chinpui.org/hack/softwares/grafana-battery/][日本語]],
+[[https://www.chinpui.org/hack/de/softwares/grafana-battery/][Deutsch]])
+for more details.
